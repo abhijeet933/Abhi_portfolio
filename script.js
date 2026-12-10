@@ -24,9 +24,9 @@ document.getElementById("year").textContent =
 
 // DEMO VIDEOS
 const demoVideos = {
-    aqua: "video/aqua.mp4",
-    floor: "video/floor.mp4",
-    spin: "video/spin.mp4",
+    aqua: "aqua.mp4",
+    floor: "floor.mp4",
+    spin: "spin.mp4",
 };
 
 const videoModal = document.getElementById("videoModal");
